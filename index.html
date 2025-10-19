@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Lời Chúc Mẹ Yêu Dấu 20/10 ✨</title>
+    <style>
+        /* Thiết lập chung và font */
+        body {
+            font-family: 'Dancing Script', cursive, sans-serif;
+            background: linear-gradient(135deg, #fff3e0 0%, #ffe0b2 100%); /* Nền màu kem/vàng ấm */
+            color: #5d4037;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            overflow: hidden; /* Quan trọng: Ngăn cuộn ngang khi chữ chạy */
+        }
+        
+        /* Nhập font Dancing Script từ Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap');
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 40px 60px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            max-width: 700px;
+            width: 90%;
+            border: 5px solid #ffab91;
+            position: relative;
+            z-index: 10;
+        }
+
+        h1 {
+            color: #d84315;
+            font-size: 3.5em;
+            margin-bottom: 15px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        h2 {
+            color: #bf360c;
+            font-size: 1.8em;
+            margin-top: 0;
+            margin-bottom: 30px;
+            font-weight: normal;
+        }
+
+        .message-box {
+            background-color: #fff8e1;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px dashed #ffab91;
+        }
+        
+        p {
+            font-size: 1.3em;
+            line-height: 2;
+            color: #3e2723;
+            text-align: center;
+            margin: 15px 0;
+            font-style: italic;
+        }
+
+        .signature {
+            margin-top: 40px;
+            font-weight: bold;
+            color: #e65100;
+            font-size: 1.6em;
+            border-top: 2px solid #ffab91;
+            padding-top: 15px;
+        }
+
+        /* KHU VỰC CHỮ CHẠY MỚI */
+        .marquee-full-width {
+            position: fixed; /* Giữ chữ chạy cố định trên màn hình */
+            top: 50%; /* Đặt vị trí chữ chạy ở giữa màn hình */
+            left: 0;
+            transform: translateY(-50%);
+            width: 100%;
+            overflow: hidden;
+            pointer-events: none;
+            z-index: 5; /* Đặt chữ chạy dưới container chính */
+            opacity: 0.2; /* Cho chữ chạy mờ đi để không làm rối mắt */
+        }
+
+        .marquee-text {
+            display: inline-block;
+            white-space: nowrap;
+            padding-left: 100%;
+            animation: marquee 20s linear infinite; /* Tốc độ chữ chạy (20s) */
+            font-size: 5em; /* Chữ chạy cực to */
+            font-weight: 700;
+            color: #ffab91; /* Màu cam nhạt */
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+            text-transform: uppercase;
+        }
+
+        @keyframes marquee {
+            0%   { transform: translate(0, 0); }
+            100% { transform: translate(-100%, 0); }
+        }
+
+        /* Tăng thêm khoảng trống cho tiêu đề chính */
+        .ribbon {
+            font-size: 3em;
+            margin-bottom: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="marquee-full-width">
+        <div class="marquee-text">MÃI YÊU MẸ &nbsp; • &nbsp; CHÚC MỪNG 20/10 &nbsp; • &nbsp; MẸ LÀ SỐ 1 &nbsp; • &nbsp;</div>
+    </div>
+
+    <div class="container">
+        <div class="ribbon">💖</div>
+        
+        <h1>MẸ YÊU DẤU CỦA CON</h1>
+        <h2>Chúc Mừng Ngày Phụ Nữ Việt Nam 20/10</h2>
+
+        <div class="message-box">
+            <p>💌 Mẹ ơi, con xin gửi đến Mẹ tất cả tình yêu thương và lòng biết ơn sâu sắc nhất trong ngày đặc biệt này.</p>
+            <p>💌 Cảm ơn Mẹ đã luôn là người phụ nữ mạnh mẽ, nhân hậu và là điểm tựa tuyệt vời nhất của con. Mọi điều tốt đẹp nhất đều dành cho Mẹ.</p>
+            <p>💌 Chúc Mẹ yêu luôn luôn vui vẻ, tràn đầy sức khỏe và có những giây phút hạnh phúc bên gia đình mình Mẹ nhé!</p>
+            <p style="font-weight: bold; color: #d84315;">Mẹ mãi là nữ hoàng trong lòng con!</p>
+        </div>
+
+        <div class="signature">
+            Con của Mẹ
+        </div>
+    </div>
+</body>
+</html>
